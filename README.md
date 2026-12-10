@@ -8,4 +8,4 @@ Static HTML/CSS/JS — no build step. Open `index.html` or host on GitHub Pages
 - `index.html` — content
 - `styles.css` — design
 - `script.js` — scroll reveals, counters, budget toggle, timeline
-- `assets/` — AI-generated illustrations from the deck
+- `assets/` — AI-generated illustrations from the deck, and the logo (`logo.png` is the 2386px transparent master; `logo-512.png`, `favicon.png` and `apple-touch-icon.png` are web sizes)
